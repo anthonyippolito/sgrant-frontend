@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #111111;
+  --color-navy-mid: #1A1A1A;
+  --color-navy-light: #2A2A2A;
+  --color-gold: #D4A017;
+  --color-gold-light: #E8BC3A;
+  --color-cream: #F8F6F2;
+  --color-slate: #6B7280;
+  --color-charcoal: #1F1F1E;
+  --color-green-compliance: #1A6B3C;
+  --color-red-muted: #991B1B;
+  --color-border: #E5E0D9;
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body: 'IBM Plex Sans', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+
+:root {
+  --navy:       #111111;
+  --navy-mid:   #1A1A1A;
+  --navy-light: #2A2A2A;
+  --gold:       #D4A017;
+  --gold-light: #E8BC3A;
+  --cream:      #F8F6F2;
+  --white:      #FFFFFF;
+  --slate:      #6B7280;
+  --charcoal:   #1F1F1E;
+  --green:      #1A6B3C;
+  --red-muted:  #991B1B;
+  --border:     #E5E0D9;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  background-color: var(--white);
+  color: var(--charcoal);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+#root { min-height: 100vh; }
+
+.scrollbar-thin::-webkit-scrollbar { height: 3px; width: 3px; }
+.scrollbar-thin::-webkit-scrollbar-track { background: transparent; }
+.scrollbar-thin::-webkit-scrollbar-thumb { background: var(--gold); }
+
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
