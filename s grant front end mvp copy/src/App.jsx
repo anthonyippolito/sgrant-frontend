@@ -4,6 +4,7 @@ import { AnimatePresence } from 'framer-motion'
 import Layout from './components/layout/Layout'
 
 // Marketing pages
+import ComingSoon from './pages/ComingSoon'
 import Home from './pages/Home'
 import Platform from './pages/Platform'
 import Donors from './pages/Donors'
@@ -47,7 +48,8 @@ function AppRoot() {
   return (
     <AnimatePresence mode="wait">
       <Routes location={location} key={location.pathname}>
-        <Route path="/" element={<Layout><Home /></Layout>} />
+        <Route path="/" element={<ComingSoon />} />
+        <Route path="/home-old" element={<Layout><Home /></Layout>} />
         <Route path="/platform" element={<Layout><Platform /></Layout>} />
         <Route path="/donors" element={<Layout><Donors /></Layout>} />
         <Route path="/how-it-works" element={<Layout><HowItWorks /></Layout>} />
